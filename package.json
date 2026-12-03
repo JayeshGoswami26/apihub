@@ -5,10 +5,10 @@
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "start": "node init && nodemon -r dotenv/config --experimental-json-modules src/index.js",
+    "start": "nodemon -r dotenv/config --experimental-json-modules src/index.js",
     "pre-commit": "lint-staged",
     "prepare": "node prepare.js",
-    "start:test-server": "node init && node -r dotenv/config --experimental-json-modules e2e/test-server.js",
+    "start:test-server": "node -r dotenv/config --experimental-json-modules e2e/test-server.js",
     "test:playwright": "set NODE_OPTIONS=--experimental-vm-modules -r dotenv/config --experimental-json-modules && npx playwright test"
   },
   "repository": {
